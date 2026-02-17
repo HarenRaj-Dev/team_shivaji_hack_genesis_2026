@@ -205,3 +205,44 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# Project-Specific Files
+# ChromaDB (Vector Database - regenerate with ingest.py)
+chroma_db/
+*.db
+*.sqlite3
+
+# Streamlit Cache
+.streamlit/
+streamlit_cache/
+streamlit_cache2/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.envrc
+
+# Virtual Environment (regenerate with venv)
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Temporary
+*.log
+logs/
+temp/
+tmp/
+test_outputs/
